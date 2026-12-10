@@ -7,7 +7,7 @@ export const AnimatedPhraseCloud = () => {
     { text: "4.8/5 Average provider rating", size: "text-xs landscape:text-sm lg:text-3xl", speed: 25 },
     { text: "All Specialties covered", size: "text-base landscape:text-lg lg:text-5xl", speed: 35 },
     { text: "Same-Day Treatment starts available", size: "text-xs landscape:text-sm lg:text-2xl", speed: 28 },
-    { text: "Instant Pre-Approval", size: "text-sm landscape:text-base lg:text-4xl", speed: 29 },
+    { text: "Fast Pre-Approval", size: "text-sm landscape:text-base lg:text-4xl", speed: 29 },
     { text: "Flexible Payments", size: "text-xs landscape:text-sm lg:text-3xl", speed: 27 },
     { text: "24/7 Support", size: "text-xs landscape:text-sm lg:text-2xl", speed: 31 },
     { text: "Credit Building Opportunity", size: "text-xs landscape:text-sm lg:text-3xl", speed: 23 },

@@ -39,18 +39,18 @@ const pathCards = [
     statLabel: "Behavioral Indicators"
   },
   {
-    title: "Instant Decision Architecture",
-    subtitle: "30-second approvals powered by deep learning",
+    title: "Fast Decision Architecture",
+    subtitle: "Approvals in less than 24 hours, powered by deep learning",
     points: [
       "Real-time processing of 50+ data points simultaneously",
       "Integration with banking APIs for instant verification",
       "Dynamic risk assessment using proprietary algorithms",
-      "Immediate treatment plan financing with personalized terms"
+      "Treatment plan financing with personalized terms"
     ],
     visual: "⚡ Speed processing visualization",
     icon: Zap,
     color: "success",
-    stat: "30 sec",
+    stat: "<24 hrs",
     statLabel: "Average Decision Time"
   },
   {

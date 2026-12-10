@@ -21,13 +21,13 @@ const pathCards = [
     visual: "📱 Mobile-friendly intake form mockup"
   },
   {
-    title: "Smart, Instant Decisions",
+    title: "Smart, Fast Decisions",
     subtitle: "Real-time pre-approvals with clear terms",
     points: [
       "Real-time pre-approvals with clear terms—no uncertainty, no waiting, no embarrassment",
-      "Instant underwriting using 30+ data points (vs traditional 3-5)",
+      "Fast underwriting using 30+ data points (vs traditional 3-5)",
       "Real-time banking verification through Plaid integration",
-      "94% approval rate in under 30 seconds"
+      "94% approval rate with decisions in less than 24 hours"
     ],
     visual: "✅ Animation showing APPROVED status"
   },

@@ -14,7 +14,7 @@ import { SEOHead, createFAQSchema } from '@/components/SEOHead';
 const patientFAQs = [
   {
     question: 'How do I apply for DentiPay financing?',
-    answer: 'Simply fill out our online application in under 5 minutes. You\'ll receive an instant decision with no impact to your credit score.'
+    answer: 'Simply fill out our online application in under 5 minutes. You\'ll receive a decision quickly, usually in less than 24 hours, with no impact to your credit score.'
   },
   {
     question: 'What credit score do I need to qualify?',

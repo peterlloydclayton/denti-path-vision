@@ -81,7 +81,7 @@ export const TestimonialsSection = () => {
       image: dentist2
     },
     {
-      quote: "PATH's instant approvals have eliminated the anxiety around financing discussions. Our patients trust the process because it actually works for dental care.",
+      quote: "PATH's fast approvals have eliminated the anxiety around financing discussions. Our patients trust the process because it actually works for dental care.",
       name: "Dr. Jennifer Rodriguez",
       specialty: "Family Dentistry",
       metric: "40% increase in case acceptance",

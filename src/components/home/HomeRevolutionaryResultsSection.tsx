@@ -75,7 +75,7 @@ export const HomeRevolutionaryResultsSection = () => {
       label: t('home.results.manual')
     },
     after: {
-      value: '30 Seconds',
+      value: 'Under 24 Hours',
       label: t('home.results.preCognitive')
     }
   }, {

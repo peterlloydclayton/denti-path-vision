@@ -33,7 +33,7 @@ const Providers = () => {
     <div className="overflow-x-hidden">
       <SEOHead
         title="For Dental Providers"
-        description="Increase case acceptance by 40% with DentiPay's AI-powered financing platform. Automate workflows, get instant approvals, and grow your practice revenue."
+        description="Increase case acceptance by 40% with DentiPay's AI-powered financing platform. Automate workflows, get fast approvals, and grow your practice revenue."
         canonicalUrl="/providers"
         jsonLd={createFAQSchema(providerFAQs)}
       />

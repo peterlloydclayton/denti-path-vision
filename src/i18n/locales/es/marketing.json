@@ -33,9 +33,9 @@
           "traditionalStat": "2-4 Semanas",
           "traditionalProblem": "Demoras de Aprobación",
           "traditionalDescription": "Los prestamistas tradicionales requieren papeleo extenso mientras las condiciones empeoran.",
-          "dentipayStat": "30 Segundos",
-          "dentipaySolution": "Decisiones Instantáneas",
-          "dentipayDescription": "IA procesa más de 50 indicadores conductuales para decisiones de financiamiento inmediatas."
+          "dentipayStat": "Menos de 24 Horas",
+          "dentipaySolution": "Decisiones Rápidas",
+          "dentipayDescription": "IA procesa más de 50 indicadores conductuales para decisiones de financiamiento en menos de 24 horas."
         },
         "card3": {
           "traditionalStat": "20-40%",
@@ -109,7 +109,7 @@
     "video": {
       "badge": "Demo de la Plataforma",
       "title": "Ve la Inteligencia en Acción",
-      "description": "Mira cómo la plataforma revolucionaria de IA de DentiPay transforma el financiamiento dental con inteligencia pre-cognitiva, decisiones instantáneas e integración perfecta que beneficia tanto a pacientes como a proveedores.",
+      "description": "Mira cómo la plataforma revolucionaria de IA de DentiPay transforma el financiamiento dental con inteligencia pre-cognitiva, decisiones rápidas e integración perfecta que beneficia tanto a pacientes como a proveedores.",
       "overlayTitle": "Experimenta el futuro del financiamiento dental",
       "watchText": "Ver Demo de la Plataforma",
       "cta": "Comenzar",
@@ -145,8 +145,8 @@
           "benefit": "Sabe que el financiamiento está disponible antes de visitar"
         },
         "step2": {
-          "title": "Pre-Calificación Instantánea",
-          "description": "Completa nuestra simple solicitud y obtén aprobación en segundos",
+          "title": "Pre-Calificación Rápida",
+          "description": "Completa nuestra simple solicitud y obtén aprobación rápidamente, en menos de 24 horas",
           "benefit": "Opciones de pago claras. Sin impacto en el puntaje crediticio"
         },
         "step3": {
@@ -172,9 +172,9 @@
           "detail": "Elige entre múltiples opciones de financiamiento que se ajustan a tu presupuesto y estilo de vida"
         },
         "instant": {
-          "title": "Aprobación Instantánea",
-          "description": "Decisiones en menos de 60 segundos con 94% de tasa de aprobación",
-          "detail": "Obtén aprobación en segundos, no en días. Comienza tu tratamiento de inmediato"
+          "title": "Aprobación Rápida",
+          "description": "Decisiones rápidas, en menos de 24 horas, con 94% de tasa de aprobación",
+          "detail": "Obtén aprobación rápidamente, en menos de 24 horas. Comienza tu tratamiento en cuanto estés aprobado"
         },
         "noFees": {
           "title": "Sin Tarifas Ocultas",
@@ -213,7 +213,7 @@
           "subtitle": "Profesional Joven",
           "treatment": "Invisalign",
           "payment": "$89/mes",
-          "quote": "Finalmente obtuve la atención dental que necesitaba sin el estrés financiero. La aprobación fue instantánea y los pagos mensuales se ajustaron perfectamente a mi presupuesto."
+          "quote": "Finalmente obtuve la atención dental que necesitaba sin el estrés financiero. La aprobación llegó rápidamente y los pagos mensuales se ajustaron perfectamente a mi presupuesto."
         },
         "johnson": {
           "name": "La Familia Johnson",
@@ -233,8 +233,8 @@
           "name": "María, 35",
           "subtitle": "Paciente de Emergencia",
           "treatment": "Endodoncia de emergencia",
-          "payment": "Aprobado en 32 segundos",
-          "quote": "Cuando necesité atención dental de emergencia, DentiPay estuvo ahí inmediatamente. Me aprobaron en 30 segundos y comencé el tratamiento el mismo día."
+          "payment": "Aprobado en menos de 24 horas",
+          "quote": "Cuando necesité atención dental de emergencia, DentiPay estuvo ahí inmediatamente. Me aprobaron en menos de 24 horas y comencé el tratamiento el mismo día."
         }
       }
     },
@@ -250,9 +250,9 @@
       "keyBenefits": "beneficios clave incluidos",
       "features": {
         "instant": {
-          "title": "Pre-Aprobación Instantánea",
+          "title": "Pre-Aprobación Rápida",
           "features": {
-            "decisions": "Decisiones en menos de 60 segundos",
+            "decisions": "Decisiones rápidas, en menos de 24 horas",
             "noImpact": "Sin impacto en tu puntaje crediticio para la precalificación",
             "clear": "Montos de aprobación claros antes de visitar al dentista"
           }
@@ -293,7 +293,7 @@
       "imageAlt": "Hermosa sonrisa - éxito del financiamiento dental",
       "trustElements": {
         "creditScore": "Sin impacto en el puntaje crediticio para la precalificación",
-        "instantDecisions": "Decisiones instantáneas en menos de 60 segundos",
+        "instantDecisions": "Decisiones rápidas, en menos de 24 horas",
         "support": "Soporte al paciente 24/7"
       }
     }
@@ -320,8 +320,8 @@
         "emergency": {
           "title": "Crisis de asequibilidad de emergencia",
           "description": "Los pacientes enfrentan costos dentales inesperados sin opciones de financiamiento adecuadas",
-          "benefit": "Aprobación instantánea disponible 24/7",
-          "benefitDescription": "Obtén aprobación en minutos, incluso durante emergencias dentales"
+          "benefit": "Aprobación rápida disponible 24/7",
+          "benefitDescription": "Obtén aprobación rápidamente, incluso durante emergencias dentales"
         },
         "timeline": {
           "title": "Desajuste de cronograma",
@@ -415,10 +415,10 @@
           "subtitle": "El Centro de Tratamiento de Aceptación del Paciente",
           "features": {
             "approval": "94% precisión de aprobación",
-            "decisions": "Decisiones en 30 segundos",
+            "decisions": "Decisiones en menos de 24 horas",
             "integration": "Integración perfecta"
           },
-          "quote": "Decisiones de financiamiento instantáneas que funcionan"
+          "quote": "Decisiones de financiamiento rápidas que funcionan"
         },
         "scope": {
           "title": "SCOPE",
@@ -439,14 +439,14 @@
       "description": "Nuestra IA propietaria habilitada por voz se especializa en financiamiento de atención médica para amplificar el potencial de tu práctica y maximizar la aceptación del paciente.",
       "features": {
         "automates": "Automatiza consultas de financiamiento de pacientes",
-        "instant": "Proporciona decisiones de aprobación instantáneas y evaluación de riesgos",
+        "instant": "Proporciona decisiones de aprobación rápidas y evaluación de riesgos",
         "generates": "Genera análisis de probabilidad de aceptación del tratamiento",
         "streamlines": "Agiliza todo tu flujo de trabajo de financiamiento"
       },
       "getStarted": "Comenzar"
     },
     "workflow": {
-      "title": "Aprobaciones Impulsadas por IA. Decisiones Instantáneas",
+      "title": "Aprobaciones Impulsadas por IA. Decisiones Rápidas",
       "description": "Desliza para ver cómo el financiamiento tradicional se transforma en soluciones inteligentes",
       "steps": {
         "step1": {
@@ -459,7 +459,7 @@
         },
         "step3": {
           "traditional": "Espera 24-48 horas por respuesta",
-          "dentipay": "Aprobación en tiempo real en <30 segundos"
+          "dentipay": "Decisiones de aprobación en menos de 24 horas"
         },
         "step4": {
           "traditional": "A menudo rechazado o cantidad insuficiente",
@@ -543,7 +543,7 @@
           "metric": "65% más rápida aceptación del tratamiento"
         },
         "jennifer": {
-          "quote": "Las aprobaciones instantáneas de PATH han eliminado la ansiedad en torno a las discusiones de financiamiento. Nuestros pacientes confían en el proceso porque realmente funciona para la atención dental.",
+          "quote": "Las aprobaciones rápidas de PATH han eliminado la ansiedad en torno a las discusiones de financiamiento. Nuestros pacientes confían en el proceso porque realmente funciona para la atención dental.",
           "name": "Dra. Jennifer Rodriguez",
           "specialty": "Odontología Familiar",
           "metric": "40% de aumento en la aceptación de casos"
@@ -659,8 +659,8 @@
   },
   "benefits": {
     "instant": {
-      "title": "Aprobación Instantánea",
-      "description": "Obtén aprobación en segundos, no días"
+      "title": "Aprobación Rápida",
+      "description": "Obtén aprobación rápidamente, en menos de 24 horas"
     },
     "flexible": {
       "title": "Pagos Flexibles",

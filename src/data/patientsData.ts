@@ -14,9 +14,9 @@ export const benefits = [
   },
   {
     icon: Clock,
-    title: 'Instant Approval',
-    description: 'Decisions in under 60 seconds with 94% approval rate',
-    detail: 'Get approved in seconds, not days. Start your treatment immediately'
+    title: 'Fast Approval',
+    description: 'Decisions quickly, in less than 24 hours, with a 94% approval rate',
+    detail: 'Get approved quickly, in less than 24 hours. Start your treatment as soon as you\'re approved'
   },
   {
     icon: Shield,
@@ -96,7 +96,7 @@ export const patientStories = [
     subtitle: 'Young Professional',
     treatment: 'Invisalign',
     payment: '$89/month',
-    quote: 'I finally got the dental care I needed without the financial stress. The approval was instant and the monthly payments fit perfectly in my budget.'
+    quote: 'I finally got the dental care I needed without the financial stress. The approval came quickly and the monthly payments fit perfectly in my budget.'
   },
   {
     name: 'The Johnson Family',
@@ -116,8 +116,8 @@ export const patientStories = [
     name: 'Maria, 35',
     subtitle: 'Emergency Patient',
     treatment: 'Emergency root canal',
-    payment: 'Approved in 32 seconds',
-    quote: 'When I needed emergency dental care, DentiPay was there immediately. I got approved in 30 seconds and started treatment the same day.'
+    payment: 'Approved in under 24 hours',
+    quote: 'When I needed emergency dental care, DentiPay was there immediately. I got approved in less than 24 hours and started treatment the same day.'
   }
 ];
 
@@ -134,9 +134,9 @@ export const financialTools = [
 export const peaceOfMindFeatures = [
   {
     icon: 'Zap',
-    title: 'Instant Pre-Approval',
+    title: 'Fast Pre-Approval',
     features: [
-      'Decisions in under 60 seconds',
+      'Decisions quickly, in less than 24 hours',
       'No impact to your credit score for pre-qualification',
       'Clear approval amounts before you visit the dentist'
     ]

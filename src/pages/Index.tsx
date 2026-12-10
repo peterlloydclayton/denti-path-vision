@@ -16,7 +16,7 @@ const Index = ({ onPlayIntro }: IndexProps) => {
     <div className="min-h-screen bg-background">
       <SEOHead
         title="AI-Powered Dental Financing"
-        description="DentiPay revolutionizes dental financing with AI-powered instant approvals, 94% acceptance rates, and flexible payment plans. Make dental care accessible for everyone."
+        description="DentiPay revolutionizes dental financing with AI-powered fast approvals, 94% acceptance rates, and flexible payment plans. Make dental care accessible for everyone."
         canonicalUrl="/"
         jsonLd={[organizationSchema, websiteSchema, dentalFinancingServiceSchema]}
       />

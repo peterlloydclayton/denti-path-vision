@@ -19,9 +19,9 @@ const IntelligentFinancing = () => {
       detail: 'Empowers patients to say "yes" to treatment'
     },
     {
-      title: 'Smart, Instant Decisions',
-      description: 'Real-time pre-approvals with clear terms',
-      detail: 'Average 3.2 seconds processing time'
+      title: 'Smart, Fast Decisions',
+      description: 'Fast pre-approvals with clear terms',
+      detail: 'Decisions quickly, in less than 24 hours'
     },
     {
       title: 'Behavioral Intelligence',
@@ -535,7 +535,7 @@ const IntelligentFinancing = () => {
                   </div>
                   
                   <div className="bg-green-100 p-4 rounded-lg">
-                    <p className="text-green-700 font-semibold">Results: 94% approval rates, instant decisions, confident patients</p>
+                    <p className="text-green-700 font-semibold">Results: 94% approval rates, fast decisions, confident patients</p>
                   </div>
                 </Card>
               </AnimatedText>
@@ -714,7 +714,7 @@ const IntelligentFinancing = () => {
                     </div>
                     <div className="flex items-center gap-4 p-4 bg-gradient-subtle rounded-lg">
                       <div className="w-8 h-8 rounded-full bg-intelligence text-white flex items-center justify-center text-sm font-bold">2</div>
-                      <span><strong>Consultation begins</strong> → PATH provides instant approval probability</span>
+                      <span><strong>Consultation begins</strong> → PATH provides an approval probability estimate</span>
                     </div>
                     <div className="flex items-center gap-4 p-4 bg-gradient-subtle rounded-lg">
                       <div className="w-8 h-8 rounded-full bg-intelligence text-white flex items-center justify-center text-sm font-bold">3</div>
@@ -745,7 +745,7 @@ const IntelligentFinancing = () => {
                     </div>
                     <div className="text-center p-4 bg-dental-green/10 rounded-lg">
                       <div className="text-2xl font-bold text-dental-green">21</div>
-                      <div className="text-sm text-muted-foreground">Instant approvals</div>
+                      <div className="text-sm text-muted-foreground">Fast approvals</div>
                     </div>
                     <div className="text-center p-4 bg-dental-peach/10 rounded-lg">
                       <div className="text-2xl font-bold text-dental-peach">$47,300</div>

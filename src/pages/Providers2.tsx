@@ -15,7 +15,7 @@ const Providers = () => {
   const keyMetrics = [
     { label: '94%', sublabel: 'Approval Prediction Accuracy' },
     { label: '40%', sublabel: 'Higher Treatment Acceptance' },
-    { label: '<30', sublabel: 'Second Decisions' },
+    { label: '<24', sublabel: 'Hour Decisions' },
     { label: '1,200+', sublabel: 'Provider Network' }
   ];
 
@@ -353,7 +353,7 @@ const Providers = () => {
                 <Card className="p-8 bg-green-50 border-green-200">
                   <h3 className="text-xl font-bold text-green-700 mb-4">DentiPay Intelligence Flow</h3>
                   <div className="space-y-3 text-green-600">
-                    <div>Instant decisions during consultation →</div>
+                    <div>Decisions in less than 24 hours →</div>
                     <div>Clear options →</div>
                     <div>Immediate patient confidence →</div>
                     <div>Higher conversions →</div>

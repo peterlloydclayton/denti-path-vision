@@ -9,7 +9,8 @@
     "build:dev": "vite build --mode development",
     "lint": "eslint .",
     "preview": "vite preview",
-    "test:submit": "node test/testApplicationSubmission.js"
+    "test:submit": "node test/testApplicationSubmission.js",
+    "test:claims": "node test/testDecisionTimelineClaims.js"
   },
   "dependencies": {
     "@googlemaps/js-api-loader": "^1.16.10",

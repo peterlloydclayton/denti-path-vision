@@ -30,7 +30,7 @@ export default function ProviderSignup() {
     'Increase case acceptance by 40% with AI-powered patient financing',
     'Automate your entire financing workflow with Echo AI assistance',
     'Join a trusted network that strengthens your brand and patient trust',
-    'Get instant approvals for 94% of patients',
+    'Get fast approvals for 94% of patients',
     'Zero setup fees or monthly minimums'
   ];
 

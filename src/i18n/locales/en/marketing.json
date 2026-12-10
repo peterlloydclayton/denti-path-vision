@@ -33,9 +33,9 @@
           "traditionalStat": "2-4 Weeks",
           "traditionalProblem": "Approval Delays",
           "traditionalDescription": "Traditional lenders require extensive paperwork while conditions worsen.",
-          "dentipayStat": "30 Seconds",
-          "dentipaySolution": "Instant Decisions",
-          "dentipayDescription": "AI processes 50+ behavioral indicators for immediate financing decisions."
+          "dentipayStat": "Under 24 Hours",
+          "dentipaySolution": "Fast Decisions",
+          "dentipayDescription": "AI processes 50+ behavioral indicators for financing decisions in less than 24 hours."
         },
         "card3": {
           "traditionalStat": "20-40%",
@@ -147,8 +147,8 @@
           "benefit": "Know financing is available before you visit"
         },
         "step2": {
-          "title": "Instant Pre-Qualification",
-          "description": "Complete our simple application and get approved in seconds",
+          "title": "Fast Pre-Qualification",
+          "description": "Complete our simple application and get approved quickly, in less than 24 hours",
           "benefit": "Clear payment options. No credit score impact"
         },
         "step3": {
@@ -174,9 +174,9 @@
           "detail": "Choose from multiple financing options that fit your budget and lifestyle"
         },
         "instant": {
-          "title": "Instant Approval",
-          "description": "Decisions in under 60 seconds with 94% approval rate",
-          "detail": "Get approved in seconds, not days. Start your treatment immediately"
+          "title": "Fast Approval",
+          "description": "Decisions quickly, in less than 24 hours, with a 94% approval rate",
+          "detail": "Get approved quickly, in less than 24 hours. Start your treatment as soon as you're approved"
         },
         "noFees": {
           "title": "No Hidden Fees",
@@ -215,7 +215,7 @@
           "subtitle": "Young Professional",
           "treatment": "Invisalign",
           "payment": "$89/month",
-          "quote": "I finally got the dental care I needed without the financial stress. The approval was instant and the monthly payments fit perfectly in my budget."
+          "quote": "I finally got the dental care I needed without the financial stress. The approval came quickly and the monthly payments fit perfectly in my budget."
         },
         "johnson": {
           "name": "The Johnson Family",
@@ -235,8 +235,8 @@
           "name": "Maria, 35",
           "subtitle": "Emergency Patient",
           "treatment": "Emergency root canal",
-          "payment": "Approved in 32 seconds",
-          "quote": "When I needed emergency dental care, DentiPay was there immediately. I got approved in 30 seconds and started treatment the same day."
+          "payment": "Approved in under 24 hours",
+          "quote": "When I needed emergency dental care, DentiPay was there immediately. I got approved in less than 24 hours and started treatment the same day."
         }
       }
     },
@@ -252,9 +252,9 @@
       "keyBenefits": "key benefits included",
       "features": {
         "instant": {
-          "title": "Instant Pre-Approval",
+          "title": "Fast Pre-Approval",
           "features": {
-            "decisions": "Decisions in under 60 seconds",
+            "decisions": "Decisions quickly, in less than 24 hours",
             "noImpact": "No impact to your credit score for pre-qualification",
             "clear": "Clear approval amounts before you visit the dentist"
           }
@@ -295,7 +295,7 @@
       "imageAlt": "Beautiful smile - dental financing success",
       "trustElements": {
         "creditScore": "No impact to credit score for pre-qualification",
-        "instantDecisions": "Instant decisions in under 60 seconds",
+        "instantDecisions": "Decisions quickly, in less than 24 hours",
         "support": "24/7 patient support"
       }
     }
@@ -322,8 +322,8 @@
         "emergency": {
           "title": "Emergency affordability crisis",
           "description": "Patients face unexpected dental costs without proper financing options",
-          "benefit": "Instant approval available 24/7",
-          "benefitDescription": "Get approved within minutes, even during dental emergencies"
+          "benefit": "Fast approval available 24/7",
+          "benefitDescription": "Get approved quickly, even during dental emergencies"
         },
         "timeline": {
           "title": "Timeline mismatch",
@@ -417,10 +417,10 @@
           "subtitle": "The Patient Acceptance Treatment Hub",
           "features": {
             "approval": "94% approval accuracy",
-            "decisions": "30-second decisions",
+            "decisions": "Decisions in less than 24 hours",
             "integration": "Seamless integration"
           },
-          "quote": "Instant financing decisions that work"
+          "quote": "Fast financing decisions that work"
         },
         "scope": {
           "title": "SCOPE",
@@ -441,14 +441,14 @@
       "description": "Our proprietary voice-enabled AI specializes in healthcare financing to amplify your practice's potential and maximize patient acceptance.",
       "features": {
         "automates": "Automates patient financing consultations",
-        "instant": "Provides instant approval decisions and risk assessment",
+        "instant": "Provides fast approval decisions and risk assessment",
         "generates": "Generates treatment acceptance probability analytics",
         "streamlines": "Streamlines your entire financing workflow"
       },
       "getStarted": "Get Started"
     },
     "workflow": {
-      "title": "AI Powered Approvals. Instant Decisions",
+      "title": "AI Powered Approvals. Fast Decisions",
       "description": "Swipe through to see how traditional financing transforms into intelligent solutions",
       "steps": {
         "step1": {
@@ -461,7 +461,7 @@
         },
         "step3": {
           "traditional": "Wait 24-48 hours for response",
-          "dentipay": "Real-time approval in <30 seconds"
+          "dentipay": "Approval decisions in less than 24 hours"
         },
         "step4": {
           "traditional": "Often rejected or insufficient amount",
@@ -545,7 +545,7 @@
           "metric": "65% faster treatment acceptance"
         },
         "jennifer": {
-          "quote": "PATH's instant approvals have eliminated the anxiety around financing discussions. Our patients trust the process because it actually works for dental care.",
+          "quote": "PATH's fast approvals have eliminated the anxiety around financing discussions. Our patients trust the process because it actually works for dental care.",
           "name": "Dr. Jennifer Rodriguez",
           "specialty": "Family Dentistry",
           "metric": "40% increase in case acceptance"
@@ -661,8 +661,8 @@
   },
   "benefits": {
     "instant": {
-      "title": "Instant Approval",
-      "description": "Get approved in seconds, not days"
+      "title": "Fast Approval",
+      "description": "Get approved quickly, in less than 24 hours"
     },
     "flexible": {
       "title": "Flexible Payments",

@@ -95,7 +95,7 @@ export const dentalFinancingServiceSchema = {
   '@context': 'https://schema.org',
   '@type': 'FinancialService',
   name: 'DentiPay Dental Financing',
-  description: 'AI-powered dental financing with instant approvals, flexible payment plans, and 94% approval rates.',
+  description: 'AI-powered dental financing with fast approvals, flexible payment plans, and 94% approval rates.',
   provider: {
     '@type': 'Organization',
     name: 'DentiPay',
@@ -114,7 +114,7 @@ export const dentalFinancingServiceSchema = {
         itemOffered: {
           '@type': 'Service',
           name: 'Patient Financing',
-          description: 'Flexible payment plans for dental procedures with instant approval decisions.',
+          description: 'Flexible payment plans for dental procedures with approval decisions in less than 24 hours.',
         },
       },
       {

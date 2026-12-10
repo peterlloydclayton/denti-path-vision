@@ -27,13 +27,13 @@ export const HomeInteractiveSection = () => {
 
   const providerBenefits = [
     { icon: TrendingUp, title: "300% Increase", desc: "in treatment acceptance rates" },
-    { icon: Clock, title: "30 Seconds", desc: "average approval time" },
+    { icon: Clock, title: "Under 24 Hours", desc: "average approval time" },
     { icon: DollarSign, title: "Same Day", desc: "payment guaranteed" },
     { icon: Target, title: "94% Success", desc: "approval rate vs 60% industry average" }
   ];
 
   const patientBenefits = [
-    { icon: Heart, title: "Instant Approval", desc: "Know your options in 30 seconds" },
+    { icon: Heart, title: "Fast Approval", desc: "Know your options in less than 24 hours" },
     { icon: CreditCard, title: "Flexible Terms", desc: "3-8 year payment options" },
     { icon: CheckCircle, title: "No Credit Impact", desc: "Soft credit check only" },
     { icon: Zap, title: "Same Day Care", desc: "Start treatment immediately" }
@@ -50,7 +50,7 @@ export const HomeInteractiveSection = () => {
 
   const patientFeatures = [
     "Voice-enabled AI assistant (Echo)",
-    "Instant pre-approval process",
+    "Fast pre-approval process",
     "Flexible payment structures",
     "Provider network access",
     "Treatment timeline guidance",
@@ -187,7 +187,7 @@ export const HomeInteractiveSection = () => {
                         className="p-6 rounded-xl bg-accent/10 border border-accent/20 text-center"
                         whileHover={{ scale: 1.05, y: -4 }}
                       >
-                        <div className="text-3xl font-bold text-accent mb-2">30 sec</div>
+                        <div className="text-3xl font-bold text-accent mb-2">&lt;24 hrs</div>
                         <div className="text-sm text-muted-foreground">Decision Time</div>
                       </motion.div>
 
@@ -264,7 +264,7 @@ export const HomeInteractiveSection = () => {
 
                       <p className="text-muted-foreground mb-6 leading-relaxed">
                         Don't let finances delay your dental health. DentiPay's revolutionary AI makes 
-                        quality dental care accessible with instant approvals and flexible payment solutions designed for you.
+                        quality dental care accessible with fast approvals and flexible payment solutions designed for you.
                       </p>
 
                       <div className="space-y-4 mb-8">
@@ -303,7 +303,7 @@ export const HomeInteractiveSection = () => {
                       </h3>
                       <p className="text-muted-foreground mb-6">
                         Experience the future of dental financing with AI that understands 
-                        your needs and provides instant, personalized solutions.
+                        your needs and provides fast, personalized solutions.
                       </p>
                     </div>
 
@@ -320,7 +320,7 @@ export const HomeInteractiveSection = () => {
                         className="p-6 rounded-xl bg-success/10 border border-success/20 text-center"
                         whileHover={{ scale: 1.05, y: -4 }}
                       >
-                        <div className="text-3xl font-bold text-success mb-2">30 sec</div>
+                        <div className="text-3xl font-bold text-success mb-2">&lt;24 hrs</div>
                         <div className="text-sm text-muted-foreground">To Approval</div>
                       </motion.div>
 
