@@ -172,7 +172,12 @@ export class VoiceAgent {
       }
 
       if (!sdpResponse.ok) {
-        throw new Error('Failed to establish WebRTC connection');
+        let reason = '';
+        try { reason = (await sdpResponse.json())?.error?.code ?? ''; } catch { /* ignore */ }
+        if (sdpResponse.status === 429 && reason === 'credit_balance_exhausted') {
+          throw new Error('Echo voice is temporarily unavailable (voice service credits exhausted).');
+        }
+        throw new Error(`Failed to establish WebRTC connection (${sdpResponse.status}${reason ? ` ${reason}` : ''})`);
       }
 
       const answer: RTCSessionDescriptionInit = {
