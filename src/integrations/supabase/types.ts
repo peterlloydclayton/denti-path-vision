@@ -21,6 +21,7 @@ export type Database = {
           created_at: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           channel: string
           context: string
@@ -45,6 +46,7 @@ export type Database = {
           notes: string | null
           party_type: Database["public"]["Enums"]["party_type"]
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -76,6 +78,7 @@ export type Database = {
           updated_at: string | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string | null
           email?: string | null
@@ -111,6 +114,7 @@ export type Database = {
           user_agent: string | null
           user_location: Json | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -152,6 +156,7 @@ export type Database = {
           signer_name: string
           user_agent: string | null
         }
+        ComputedFields: never
         Insert: {
           consent_given?: boolean
           created_at?: string
@@ -192,6 +197,7 @@ export type Database = {
           signature_id: string
           storage_path: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           file_name: string
@@ -334,6 +340,7 @@ export type Database = {
           years_at_job: number | null
           zip_code: string | null
         }
+        ComputedFields: never
         Insert: {
           additional_info?: string | null
           alimony_child_support?: number | null
@@ -569,6 +576,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string | null
           id?: string
