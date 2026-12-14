@@ -31,10 +31,10 @@ serve(async (req) => {
     }
     const instructions = await buildEchoInstructions(body);
 
-    const OPENAI_API_KEY = (Deno.env.get('DENTIPAY_ECHO_OPENAI_API_KEY') || Deno.env.get('OPENAI_API_KEY'));
+    const OPENAI_API_KEY = Deno.env.get('DENTIPAY_ECHO_OPENAI_API_KEY');
     if (!OPENAI_API_KEY) {
-      console.error('OPENAI_API_KEY is not set');
-      throw new Error('OPENAI_API_KEY is not configured');
+      console.error('DENTIPAY_ECHO_OPENAI_API_KEY is not set');
+      throw new Error('DENTIPAY_ECHO_OPENAI_API_KEY is not configured');
     }
 
     console.log('Generating ephemeral token for OpenAI Realtime API...');
