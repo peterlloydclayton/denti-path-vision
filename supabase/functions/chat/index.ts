@@ -25,7 +25,7 @@ serve(async (req) => {
     const { messages } = body;
     const systemPrompt = await buildEchoInstructions(body);
     
-    const OPENAI_API_KEY = Deno.env.get("OPENAI_API_KEY");
+    const OPENAI_API_KEY = (Deno.env.get("DENTIPAY_ECHO_OPENAI_API_KEY") || Deno.env.get("OPENAI_API_KEY"));
     if (!OPENAI_API_KEY) {
       throw new Error("OPENAI_API_KEY is not configured");
     }
