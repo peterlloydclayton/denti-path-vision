@@ -2,6 +2,7 @@ import { serve } from "https://deno.land/std@0.168.0/http/server.ts";
 import "https://deno.land/x/xhr@0.1.0/mod.ts";
 import { buildEchoInstructions } from "../_shared/echo-channel.ts";
 import { isAuthorizedEchoRequest } from "../_shared/echo-auth.ts";
+import { hasValidEchoKey, selectRealtimeProfile } from "./session-config.ts";
 
 const corsHeaders = {
   'Access-Control-Allow-Origin': '*',
@@ -31,13 +32,19 @@ serve(async (req) => {
     }
     const instructions = await buildEchoInstructions(body);
 
+    // Fixed profiles only: the caller's model string is never forwarded.
+    const profile = selectRealtimeProfile(
+      body,
+      hasValidEchoKey(req.headers.get("x-echo-key"), Deno.env.get("ECHO_ACCESS_KEY")),
+    );
+
     const OPENAI_API_KEY = Deno.env.get('DENTIPAY_ECHO_OPENAI_API_KEY');
     if (!OPENAI_API_KEY) {
       console.error('DENTIPAY_ECHO_OPENAI_API_KEY is not set');
       throw new Error('DENTIPAY_ECHO_OPENAI_API_KEY is not configured');
     }
 
-    console.log('Generating ephemeral token for OpenAI Realtime API...');
+    console.log(`Generating ephemeral token for OpenAI Realtime API (profile: ${profile.name}, model: ${profile.model})...`);
 
     // Request an ephemeral token from OpenAI (new client_secrets endpoint)
     const response = await fetch("https://api.openai.com/v1/realtime/client_secrets", {
@@ -49,18 +56,13 @@ serve(async (req) => {
       body: JSON.stringify({
         session: {
           type: "realtime",
-          model: "gpt-realtime",
+          model: profile.model,
           instructions,
           audio: {
-            output: { voice: "sage" },
+            output: { voice: profile.voice },
             input: {
-              transcription: { model: "whisper-1", language: "en" },
-              turn_detection: {
-                type: "server_vad",
-                threshold: 0.8,
-                prefix_padding_ms: 500,
-                silence_duration_ms: 1500,
-              },
+              transcription: profile.transcription,
+              turn_detection: profile.turn_detection,
             },
           },
           tools: [
